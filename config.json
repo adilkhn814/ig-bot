@@ -1,0 +1,14 @@
+{
+"triggers": ["price", "book", "rent"],
+
+"messages": {
+"alreadyFollowing": "Hi {{username}}! Here are the details: https://your-site.example/prices",
+"notFollowingAsk": "To get details you need to follow us. After following, click the button below.",
+"afterFollow": "Thanks for following! Here are your details: https://your-site.example/prices",
+"stillNotFollowing": "Please follow @YourInstagramHandle to get the details. Then click 'Kindly share details' again."
+},
+
+"quickReplies": [
+{ "title": "Kindly share details", "payload": "ASK_SHARE" }
+]
+}
